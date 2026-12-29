@@ -1,0 +1,11 @@
+{
+ "name":"OPUS N.",
+ "short_name":"OPUS N.",
+ "description":"Private personal archive, journal and planner.",
+ "start_url":"./index.html#today",
+ "scope":"./",
+ "display":"standalone",
+ "background_color":"#2b2029",
+ "theme_color":"#481c33",
+ "icons":[{"src":"assets/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"assets/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"}]
+}
